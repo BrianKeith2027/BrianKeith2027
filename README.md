@@ -15,6 +15,7 @@ I build production machine learning systems and scalable data pipelines. Current
 - 🧠 **AI/ML:** Building and deploying production machine learning models
 - 🔧 **Data Engineering:** Designing scalable ETL/ELT pipelines with Databricks & Spark
 - 📊 **Data Harmonization:** Transforming raw, messy data into AI-ready datasets
+- 🤖 **LLM/RAG:** Building a clinical decision support RAG pipeline powered by LangChain & ChromaDB
 
 ---
 
@@ -31,6 +32,7 @@ I build production machine learning systems and scalable data pipelines. Current
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 
 ### Data Engineering & Cloud
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
@@ -57,21 +59,25 @@ I build production machine learning systems and scalable data pipelines. Current
 | 🏥 **[Heart-Disease-Prediction-Tool](https://github.com/BrianKeith2027/Heart-Disease-Prediction-Tool)** | ML model predicting heart disease risk with lifestyle recommendations | Python, Scikit-learn, Jupyter |
 | 📈 **[Retail-Sales-Trend](https://github.com/BrianKeith2027/Retail-Sales-Trend)** | Sales trend analysis for the beverage industry | Python, Pandas, Jupyter |
 | 🔄 **[Data Harmonization Pipeline](https://github.com/BrianKeith2027/data-harmonization-pipeline)** | Automated pipeline for cleaning and unifying messy datasets | Python, Pandas, Fuzzy Matching |
-| ⚡ **[Spark Medallion Pipeline](https://github.com/BrianKeith2027/spark-medallion-pipeline)** | Medallion Architecture data pipeline (Bronze → Silver → Gold) | PySpark, Delta Lake |
+| ⚡ **[Spark Medallion Pipeline](https://github.com/BrianKeith2027/spark-medallion-pipeline)** | Medallion Architecture data pipeline (Bronze to Silver to Gold) | PySpark, Delta Lake |
 | 📊 **[Automated Data Quality Monitor](https://github.com/BrianKeith2027/automated-data-quality-monitor)** | Automated data quality monitoring with anomaly detection and profiling | Python, SciPy, Pandas |
 | ❄️ **[Snowflake Analytics Dashboard](https://github.com/BrianKeith2027/snowflake-analytics-dashboard)** | End-to-end Snowflake analytics with Snowpark Python and interactive Streamlit visualizations | Snowflake, Snowpark, Streamlit, Plotly |
 | 🧬 **[MLOps Clinical Trial Predictor](https://github.com/BrianKeith2027/mlops-clinical-trial-predictor)** | End-to-end MLOps pipeline predicting clinical trial outcomes with FastAPI serving, MLflow tracking, and CI/CD | FastAPI, MLflow, Docker, XGBoost |
+| 🧠 **[Healthcare Knowledge Graph ML](https://github.com/BrianKeith2027/healthcare-knowledge-graph-ml)** | Healthcare analytics platform combining Neo4j knowledge graphs, ML predictions, and LLM-powered natural language querying for clinical insights | Python, Neo4j, LangChain, Scikit-learn |
+| 📣 **[Ad Spend Forecaster](https://github.com/BrianKeith2027/ad-spend-forecaster)** | Advertising spend monitoring and forecasting platform using Prophet, ARIMA, and XGBoost with budget optimization and interactive Streamlit dashboards | Python, Prophet, XGBoost, Streamlit |
+| 🚀 **[Product Growth Simulator](https://github.com/BrianKeith2027/product-growth-simulator)** | Data-driven growth modeling platform with Monte Carlo simulation, sensitivity analysis, and stakeholder trade-off dashboards for scaling products | Python, Monte Carlo, Pandas, Streamlit |
+| 🤖 **[Clinical LLM RAG Pipeline](https://github.com/BrianKeith2027/clinical-llm-rag-pipeline)** | RAG-powered clinical decision support system ingesting medical literature, structured via ChromaDB vector store, and served via FastAPI + Streamlit *(In Progress)* | Python, LangChain, ChromaDB, FastAPI, HuggingFace |
 
 ---
 
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=BrianKeith2027&show_icons=true&theme=default" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=BrianKeith2027&show_icons=true&theme=default" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BrianKeith2027&theme=default" alt="GitHub Streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=BrianKeith2027&theme=default" alt="GitHub Streak" />
 </p>
 
 ---
@@ -94,5 +100,5 @@ I build production machine learning systems and scalable data pipelines. Current
 ---
 
 <p align="center">
-  <i>Open to AI Engineer, Senior Data Engineer, and ML Research Scientist opportunities</i>
+<i>Open to AI Engineer, Senior Data Engineer, and ML Research Scientist opportunities</i>
 </p>
